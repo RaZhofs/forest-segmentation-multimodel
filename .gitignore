@@ -24,3 +24,8 @@ Thumbs.db
 images/
 masks/
 # meta_data.csv
+
+# --- DOCUMENTATION AND PRESENTATIONS ---
+# Ignore PDFs and PPTX files to keep the repository lightweight (e.g. final reports and presentations)
+*.pdf
+*.pptx
