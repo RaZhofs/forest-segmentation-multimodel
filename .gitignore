@@ -1,0 +1,26 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# --- PROJECT DATASET (Highly recommended to ignore large files) ---
+# Un-comment the lines below if you do not want to upload the images/masks to Git.
+# GitHub has a limit of 100MB per file and a repository size recommendation of under 1-5GB.
+images/
+masks/
+# meta_data.csv
