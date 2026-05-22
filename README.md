@@ -4,7 +4,7 @@ This repository contains a Deep Learning project dedicated to segmenting forest 
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 * **Efficient Data Pipeline**: Built using the `tf.data` API, leveraging asynchronous prefetching, mapping, and caching to ensure optimal GPU utilization.
 * **Mixed Precision Training**: Configured with `mixed_float16` policy, enabling faster training and lower memory consumption on modern NVIDIA GPUs.
@@ -18,7 +18,7 @@ This repository contains a Deep Learning project dedicated to segmenting forest 
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 .
@@ -51,7 +51,7 @@ This repository contains a Deep Learning project dedicated to segmenting forest 
 
 ---
 
-## 🖥️ How to Run
+##  How to Run
 
 1. Place your dataset under `images/` and `masks/` folders inside the root directory.
 2. Ensure that image filenames match mask filenames (e.g., image `10452_sat_08.jpg` corresponding to mask `10452_mask_08.jpg`).
@@ -62,7 +62,7 @@ This repository contains a Deep Learning project dedicated to segmenting forest 
 
 ---
 
-## 📊 Training Specifications
+##  Training Specifications
 
 * **Input Image Size**: $288 \times 288$ pixels
 * **Batch Size**: 16
